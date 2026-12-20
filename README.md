@@ -4,7 +4,8 @@ Skia-GPU-Powder-3D 1.0
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/Skia-GPU-Powder-3D)    
       
 <img height="500" alt="Unbenannt" src="https://github.com/user-attachments/assets/73d55dc3-0891-4bd5-972d-b24809f5972a" />
-
+    
+Sample Video: https://youtu.be/KOY9rjnF24E   
 
 A 100% GPU-accelerated 3D Falling Sand & Voxel Physics Sandbox for Delphi
 (FireMonkey / FMX) powered by OpenGL 4.3 Compute Shaders and Skia4Delphi.
