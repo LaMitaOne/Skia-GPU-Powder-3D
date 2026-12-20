@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.943,C:\Users\Lenovo\Downloads\SkiaPowder\Project2.dproj=C:\Users\Lenovo\Documents\Embarcadero\Studio\Projekte\Project2.dproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.551,C:\Users\Lenovo\Downloads\SkiaPowder\Unit2.fmx=C:\Users\Lenovo\Documents\Embarcadero\Studio\Projekte\Unit2.fmx</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.319,C:\Users\Lenovo\Downloads\SkiaPowder\uSkiaPowder.pas=C:\Users\Lenovo\Downloads\SkiaPowder\Unit1.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.305,=C:\Users\Lenovo\Documents\Embarcadero\Studio\Projekte\Unit2.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.551,C:\Users\Lenovo\Downloads\SkiaPowder\Unit2.pas=C:\Users\Lenovo\Documents\Embarcadero\Studio\Projekte\Unit2.pas</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.090,=C:\Users\Lenovo\Downloads\SkiaPowder\Unit1.pas</Transaction>
+    <Transaction>2026.12.20 07:43:23.248,C:\Users\Lenovo\Downloads\GPU3dPowder\uSkiaPowder.pas=</Transaction>
+    <Transaction>2026.12.20 07:43:36.578,=C:\Users\Lenovo\Downloads\GPU3dPowder\uSkiaPowder3DShaders.pas</Transaction>
+    <Transaction>2026.12.20 07:43:36.743,=C:\Users\Lenovo\Downloads\GPU3dPowder\uSkiaPowder3D.pas</Transaction>
+  </Transactions>
+</BorlandProject>
